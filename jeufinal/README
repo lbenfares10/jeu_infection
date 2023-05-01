@@ -1,0 +1,20 @@
+JABRANE khalil 22112467
+Ben faras larbi 22110518
+KISSAMI safae 22107869
+Nadir hamza 21911742
+
+Compilation et Execution:
+Afin de pouvoir compiler et executer ce projet,sous linux créer un dossier build dehors le dossier src afin d'avoir l'architecture suivante:
+-build:code produit et prêt a l'éxecution
+-src:qui contient le package infection de l'ensemble des class Java
+
+*Création du dossier build :
+  -mkdir build 
+*Compilation: placez-vous tout d'abord dans le repertoire "src"
+  - javac -d ../build infection/*.java ( Cette commande permet de compiler tout les classe java dans le dossier src et les places dans le dossier build)
+*Execution: en etant toujours dans le repertoire "src" taper la commande ci-dessous
+  - java -cp ../build infection/Demo avec les  (Afin de lancer la class de demonstration du jeu)
+ paramétres demandés par exemple 2 3 true :
+- 2: la profondeur de BLEU
+-3: la profondeur de ROUGE
+-true:en utilisant alpha-beta
